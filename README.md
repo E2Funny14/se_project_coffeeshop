@@ -15,4 +15,11 @@ This is the second project of the Software Engineering program at TripleTen. It 
 
 Add your ideas here :)
 
-![deep thinking](./images/demo/Brainstorm.jpg)
+![deep thinking](./images/demo/Cool%20Guy.gif)
+# MyAwesomeProject
+## Recent Updates 
+**v1.1.0** Added user authentication (2023-10-10)
+
+**v1.0.0** Initial release (2023-09-01)
+## Description
+
