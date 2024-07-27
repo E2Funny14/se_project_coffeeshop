@@ -12,8 +12,24 @@ This is the second project of the Software Engineering program at TripleTen. It 
 - CSS animation and transform
 
 ## Plan on improving the project
-
-Add your ideas here :)
-
 ![deep thinking](./images/demo/Cool%20Guy.gif)
 
+- Add Responsiveness
+- Enhance Accessibility
+- Expand Content
+- Integrate JavaScript
+
+
+## Technologies Used
+**HTML5**
+
+**CSS3**
+
+## Screenshots
+![Home Page](./images/demo/Screenshot%20(7).png)*Home Page*
+![Recipes](./images/demo/Screenshot%20(9).png)*Recipes Section*
+![Reservation](./images/demo/Screenshot%20(8).png)*Reservation Section*
+
+## Deployment and System Requirements
+
+A modern web browser (e.g. Chrome, Firefox, Edge)
