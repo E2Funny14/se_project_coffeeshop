@@ -1,0 +1,88 @@
+.reservation {
+  background-color: #d9e7ff;
+  background-image: url(../images/background_reservation.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+  margin: 0;
+}
+
+.reservation__title {
+  margin: 0;
+  text-align: center;
+  font-family: "Inter , Arial, sans-serif";
+  font-weight: 500;
+  font-size: 44px;
+  line-height: 52px;
+  padding: 100px 0 80px;
+}
+
+.reservation__form {
+  margin: 0 auto;
+  max-width: 385px;
+}
+
+.form__fieldset {
+  border: none;
+  padding: 0;
+  font-family: "Inter , Arial, sans-serif";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+}
+
+.form__label {
+  margin-bottom: 5px;
+  display: block;
+  font-family: "Inter , Arial, sans-serif";
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+}
+
+.form__input {
+  border-radius: 4px;
+  margin-bottom: 20px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  width: 100%;
+  box-sizing: border-box;
+  font-family: "Inter , Arial, sans-serif";
+  font-size: 20px;
+  line-height: 30px;
+  color: #838383;
+}
+
+.form__checkbox {
+  margin-right: 10px;
+  border-radius: 2px;
+  vertical-align: middle;
+}
+
+.form__label--checkbox {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.form__button {
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  max-width: 120px;
+  align-self: center;
+  transition: opacity 0.3s ease;
+  font-family: "Inter , Arial, sans-serif";
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+}
+
+.form__button:hover {
+  opacity: 0.7;
+}
