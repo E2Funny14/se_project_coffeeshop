@@ -29,4 +29,9 @@
   text-decoration: none;
   color: #000;
   font-size: 16px;
+  transition: color 0.3s ease-in-out;
+}
+
+.nav__link:hover {
+  color: #2f80ed;
 }
