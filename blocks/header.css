@@ -41,7 +41,7 @@
   color: blue;
   font-style: italic;
   display: block;
-  font-family: "Noto Serif", Times New Roman, serif;
+  font-family: "Noto Serif", "Times New Roman", serif;
   font-size: 60px;
   line-height: 72px;
   font-weight: 400;
@@ -49,7 +49,7 @@
 
 .header__description {
   max-width: 683px;
-  font-family: "Noto Serif", Times New Roman, serif;
+  font-family: "Noto Serif", "Times New Roman", serif;
   font-size: 20px;
   line-height: 30px;
   margin: 20px 0 0;

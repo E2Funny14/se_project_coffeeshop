@@ -22,7 +22,7 @@
 .about__content {
   margin-top: 20px;
   max-width: 660px;
-  font-family: "Noto Serif", Times New Roman,  serif;
+  font-family: "Noto Serif", "Times New Roman", serif;
   font-size: 20px;
   line-height: 30px;
 }
