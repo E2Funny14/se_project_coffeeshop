@@ -52,6 +52,7 @@
   font-size: 20px;
   line-height: 30px;
   color: #838383;
+  height: 60px;
 }
 
 .form__checkbox {
@@ -60,9 +61,9 @@
   vertical-align: middle;
 }
 
-.form__label--checkbox {
+.form__label.form__label-checkbox {
   display: flex;
-  align-items: center;
+  justify-content: center;
   margin-bottom: 20px;
 }
 
@@ -73,13 +74,15 @@
   border: none;
   border-radius: 4px;
   cursor: pointer;
-  max-width: 120px;
+  width: 100%;
   align-self: center;
   transition: opacity 0.3s ease;
   font-family: "Inter", Arial, sans-serif;
   font-weight: 500;
   font-size: 16px;
   line-height: 20px;
+  margin-bottom: 32px;
+  height: 60px;
 }
 
 .form__button:hover {

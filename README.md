@@ -28,8 +28,8 @@ This is the second project of the Software Engineering program at TripleTen. It 
 ## Screenshots
 ![Home Page](./images/demo/Screenshot%20(7).png)*Home Page*
 ![Recipes](./images/demo/Screenshot%20(9).png)*Recipes*
-![Reservation](./images/demo/Screenshot%20(8).png)*Reservation*
-![About](./images/demo/Screenshot%20(10).png)*About*
+![Reservation](./images/demo/Screenshot%20(16).png)*Reservation*
+![About](./images/demo/Screenshot%20(15).png)*About*
 
 ## Deployment and System Requirements
 
