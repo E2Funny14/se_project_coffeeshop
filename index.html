@@ -13,12 +13,13 @@
       name="keywords"
       content="coffee, pastries, coffee shop, cafe, best coffee, bakery"
     />
-    <link rel="stylesheet" href="pages/index.css" />
+    <link rel="stylesheet" href="./pages/index.css" type="text/css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
+      type="text/css"
     />
     <link rel="icon" href="favicon.ico" />
   </head>
@@ -131,6 +132,8 @@
                 placeholder="1-8"
                 required
               />
+            </fieldset>
+            <fieldset class="form__fieldset">
               <label class="form__label" for="datetime">Date & Time *</label>
               <input
                 class="form__input"
@@ -148,6 +151,8 @@
                 placeholder="email@email.com"
                 required
               />
+            </fieldset>
+            <fieldset class="form__fieldset">
               <label class="form__label form__label-checkbox" for="terms">
                 <input
                   class="form__checkbox"
@@ -238,7 +243,7 @@
             </div>
           </div>
         </section>
-        <section id="Contacts" class="about">
+        <section id="footer" class="about">
           <h2 class="about__title">About the Coffee Shop</h2>
           <div class="about__content">
             <p class="about__paragrah">
@@ -264,36 +269,29 @@
                 alt=" light coffeeshop logo"
               />
             </div>
-              <h3 class="footer__social-heading">Social Media</h3>
-              <ul class="footer__list">
-                <li class="footer__list-item">
-                  <a
-                    href="https://www.facebook.com"
-                    class="footer__social-link"
-                  >
-                    <img
-                      src="./se_project_2_files/facebook_white.svg"
-                      alt="facebook icon"
-                      class="footer__social-icon"
-                    />Facebook
-                  </a>
-                </li>
-                <li class="footer__list-item">
-                  <a
-                    href="https://www.instagram.com"
-                    class="footer__social-link"
-                  >
-                    <img
-                      src="./images/instagram_white.svg"
-                      alt="instagram icon"
-                      class="footer__social-icon"
-                    />Instagram
-                  </a>
-                </li>
-              </ul>
-            </div>
-            <div class="footer__copyright">© 2023 Eian Jennings</div>
+            <h3 class="footer__social-heading">Social Media</h3>
+            <ul class="footer__list">
+              <li class="footer__list-item">
+                <a href="https://www.facebook.com" class="footer__social-link">
+                  <img
+                    src="./se_project_2_files/facebook_white.svg"
+                    alt="facebook icon"
+                    class="footer__social-icon"
+                  />Facebook
+                </a>
+              </li>
+              <li class="footer__list-item">
+                <a href="https://www.instagram.com" class="footer__social-link">
+                  <img
+                    src="./images/instagram_white.svg"
+                    alt="instagram icon"
+                    class="footer__social-icon"
+                  />Instagram
+                </a>
+              </li>
+            </ul>
           </div>
+          <div class="footer__copyright">© 2023 Eian Jennings</div>
         </footer>
       </main>
     </div>
