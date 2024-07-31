@@ -26,8 +26,8 @@ This is the second project of the Software Engineering program at TripleTen. It 
 **CSS3**
 
 ## Screenshots
-![Home Page](./images/demo/Screenshot%20(7).png)*Home Page*
-![Recipes](./images/demo/Screenshot%20(9).png)*Recipes*
+![Home Page](./images/demo/Screenshot%20(11).png)*Home Page*
+![Recipes](./images/demo/Screenshot%20(12).png)*Recipes*
 ![Reservation](./images/demo/Screenshot%20(16).png)*Reservation*
 ![About](./images/demo/Screenshot%20(15).png)*About*
 
