@@ -1,8 +1,14 @@
 .recipes {
-  padding: 80px;
+  padding: 100px 80px 215px;
+  background-color: #0a2750;
+  background-image: url(../images/background_recipes.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
 }
 
 .recipes__title {
+  margin: 0;
   color: #fff;
   max-width: 589px;
   font-family: "Inter", Arial, sans-serif;
@@ -15,7 +21,7 @@
   color: #fff;
   max-width: 438px;
   margin-top: 24px;
-  margin-bottom: 80px;
+  margin-bottom: 0;
   font-family: "Noto Serif", "Times New Roman", serif;
   font-size: 20px;
   line-height: 30px;
@@ -25,6 +31,8 @@
   display: flex;
   justify-content: center;
   gap: 40px;
+  padding-left: 0;
+  margin: 80px 0 215px;
 }
 
 .recipes__video-wrapper {
@@ -41,7 +49,7 @@
 }
 
 .recipes__iframe {
-  width: 100%;
+  width: 480px;
   height: 273px;
   border: none;
 }
@@ -51,6 +59,7 @@
   justify-content: space-between;
   color: #fff;
   margin-top: 24px;
+  margin-bottom: 0;
 }
 
 .recipes__video-caption__span {
