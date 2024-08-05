@@ -150,7 +150,7 @@
             </fieldset>
             <button class="form__button" type="submit">Book a Table</button>
             <fieldset class="form__fieldset">
-              <label class="form__label form__label-checkbox" for="terms">
+              <label class="form__label_type_checkbox" for="terms">
                 <input
                   class="form__checkbox"
                   type="checkbox"
@@ -242,14 +242,14 @@
         <section id="About" class="about">
           <h2 class="about__title">About the Coffee Shop</h2>
           <div class="about__content">
-            <p class="about__paragrah">
+            <p class="about__paragraph">
               Our coffee shop is located in the Triple Peaks Library. It
               features 6 tables and free Wifi.
             </p>
-            <p class="about__paragrah">
+            <p class="about__paragraph">
               Our main mission is keeping guests cozy and energized.
             </p>
-            <p class="about__paragrah">
+            <p class="about__paragraph">
               Besides that, we try to reduce our environmental impact - so we
               don't sell single-cups. But you can buy one of our reusable cups!
             </p>
@@ -260,35 +260,36 @@
       </main>
       <footer id="footer" class="footer">
         <div class="footer__content">
-          <div class="footer__logo">
-            <img
-              src="./images/logo_coffeeshop_light.svg"
-              alt=" light coffeeshop logo"
-            />
+          <img
+            class="footer__logo"
+            src="./images/logo_coffeeshop_light.svg"
+            alt=" light coffeeshop logo"
+          />
+          <div>
+            <h3 class="footer__social-heading">Social Media</h3>
+            <ul class="footer__list">
+              <li class="footer__list-item">
+                <a href="https://www.facebook.com" class="footer__social-link">
+                  <img
+                    src="./se_project_2_files/facebook_white.svg"
+                    alt="facebook icon"
+                    class="footer__social-icon"
+                  />Facebook
+                </a>
+              </li>
+              <li class="footer__list-item">
+                <a href="https://www.instagram.com" class="footer__social-link">
+                  <img
+                    src="./images/instagram_white.svg"
+                    alt="instagram icon"
+                    class="footer__social-icon"
+                  />Instagram
+                </a>
+              </li>
+            </ul>
           </div>
-          <div class="footer__social-heading">Social Media</div>
-          <ul class="footer__list">
-            <li class="footer__list-item">
-              <a href="https://www.facebook.com" class="footer__social-link">
-                <img
-                  src="./se_project_2_files/facebook_white.svg"
-                  alt="facebook icon"
-                  class="footer__social-icon"
-                />Facebook
-              </a>
-            </li>
-            <li class="footer__list-item">
-              <a href="https://www.instagram.com" class="footer__social-link">
-                <img
-                  src="./images/instagram_white.svg"
-                  alt="instagram icon"
-                  class="footer__social-icon"
-                />Instagram
-              </a>
-            </li>
-          </ul>
         </div>
-        <div class="footer__copyright">© 2023 Eian Jennings</div>
+        <p class="footer__copyright">© 2023 Eian Jennings</p>
       </footer>
     </div>
   </body>
